@@ -1,4 +1,4 @@
-# CON²PHYS analysis code (Jeff Stott)
+# CON²PHYS analysis code
 
 This is the code behind my submission to the CON²PHYS many-analysts study (https://mchini.github.io/con2phys/).
 The dataset and the instructions are on the organisers' page. The data are not in this repository.
